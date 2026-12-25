@@ -1,0 +1,9 @@
+{
+  "expected": {"currency": "INR", "scale": 2, "minor": 1000},
+  "entries": [
+    {"currency": "INR", "scale": 2, "minor": 334},
+    {"currency": "INR", "scale": 2, "minor": 333},
+    {"currency": "INR", "scale": 2, "minor": 333}
+  ],
+  "tolerance_minor": 0
+}

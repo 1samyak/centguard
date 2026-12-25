@@ -1,0 +1,5 @@
+{
+  "total": {"currency": "INR", "scale": 2, "minor": 1000},
+  "weights": {"north": 1, "south": 1, "west": 1},
+  "increment": 1
+}

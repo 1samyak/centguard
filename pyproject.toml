@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "centguard"
+version = "0.1.0"
+description = "Exact settlement rounding, conserved allocation, and reconciliation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["money", "rounding", "allocation", "fintech"]
+
+[project.scripts]
+centguard = "centguard.cli:main"
+
+[tool.setuptools]
+packages = ["centguard"]
